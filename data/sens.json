@@ -1,5 +1,47 @@
 [
   {
+    "title": "ATEL – INTERIM UNAUDITED RESULTS",
+    "date": "2026-11-27",
+    "category": "Financial Statements",
+    "type": "Earnings",
+    "tickers": [
+      "ATEL"
+    ],
+    "source": "LuSE SENS",
+    "url": "https://www.luse.co.zm/sens-category/financial-statements/"
+  },
+  {
+    "title": "ZSUG – Final Dividend Notice Announcement",
+    "date": "2026-11-27",
+    "category": "Dividends",
+    "type": "Dividends",
+    "tickers": [
+      "ZSUG"
+    ],
+    "source": "LuSE SENS",
+    "url": "https://www.luse.co.zm/sens-category/dividends/"
+  },
+  {
+    "title": "ZCCM-Results of EGM Announcement",
+    "date": "2026-11-19",
+    "category": "AGM/EGM",
+    "type": "Earnings",
+    "tickers": [
+      "ZCCM-IH"
+    ],
+    "source": "LuSE SENS",
+    "url": "https://www.luse.co.zm/sens-category/annual-and-extraordinary-general-meeting/"
+  },
+  {
+    "title": "ZAMEFA PLC NOTICE OF THE AGM",
+    "date": "2026-11-17",
+    "category": "AGM/EGM",
+    "type": "AGM",
+    "tickers": [],
+    "source": "LuSE SENS",
+    "url": "https://www.luse.co.zm/sens-category/annual-and-extraordinary-general-meeting/"
+  },
+  {
     "title": "SCBZ – MARKET UPDATE ON SALE OF WEALTH AND RETAIL BUSINESS",
     "date": "2026-11-18",
     "category": "General Announcements",

@@ -1,13 +1,5 @@
 [
   {
-    "ticker": "ZSUG",
-    "date": "2026-11-27",
-    "displayDate": "Nov 27",
-    "type": "Dividend",
-    "desc": "Dividend Notice (est)",
-    "confidence": "estimated"
-  },
-  {
     "ticker": "ATEL",
     "date": "2027-03-15",
     "displayDate": "Mar 15",
@@ -153,6 +145,14 @@
   },
   {
     "ticker": "RFIN",
+    "date": "2027-03-15",
+    "displayDate": "Mar 15",
+    "type": "Earnings",
+    "desc": "Annual Results (est)",
+    "confidence": "estimated"
+  },
+  {
+    "ticker": "PRIM",
     "date": "2027-03-15",
     "displayDate": "Mar 15",
     "type": "Earnings",
