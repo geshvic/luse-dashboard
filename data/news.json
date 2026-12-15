@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-15",
+    "category": "Market",
+    "title": "CEC tops LuSE trades with K1m turnover",
+    "summary": "The Mast Newspaperhttps://mastmediazm.com › Business",
+    "source": "Mast Media Zambia",
+    "url": "https://www.google.com/goto?url=CAESgwEBxCJF17WHX_lztWaZUW_i40MWBuypgERohbHgP4YldfFn7Gw_XwQpYMFzFievQv8YnhdgoqHKJPeEz6i_VPbworPRx2YUm8x8I-IM-YKAGba6M4IeMJM9Lk_xbAVDH9mxU2a5fvd3XzuaRPCOsfBKIvxvrzXHgUwOFP4dkOLTQqboLg&gsessionid=6dC2BdClH2_DHqgpHmvXGsaOui17DtVEpLWV_kfba6hcupbRW6uNhQ",
+    "tickers": []
+  },
+  {
+    "date": "2026-12-15",
     "category": "Economy",
     "title": "Zambia Wins $1.43 Billion IMF Deal With Vow of Fiscal Discipline - Bloomberg",
     "summary": "Bloomberg framing of the same IMF board approval: Zambia secured US$1.43bn over 36 months on a fiscal-discipline pledge, closing the successor-programme gap that had been open since the September staff-level agreement.",
@@ -144,15 +153,6 @@
     "tickers": [
       "ZCCM-IH"
     ]
-  },
-  {
-    "date": "2026-12-15",
-    "category": "Corporate",
-    "title": "27th Nov 2026",
-    "summary": "Zambian Business Timeshttps://zambianbusinesstimes.com › 2026/11 › Z...",
-    "source": "Zambian Business Times",
-    "url": "https://www.google.com/goto?url=CAESuAEBxCJF1_zhBn5INevWKBrZLLOExKq9CzTKSub5vXFIs8dTe9emRRvcwrjo2-g1oREH0jooAywW7-lQxhjvavCno-SNiiG3Jv4kXjzDkiAgsCL6kmbKr7NC0JDnQT_mCqAJVn_tO0NAtrErK2nthyDY0Vz1UYxBOSWPkA1CXjoYuQa5HLmmSkezyxOETMkeFWrF0KOVuLN7JxCnpm-tg-TTteubY6eKRKGw7uQX80TkujOyz8WlzG6u&gsessionid=kh1efCP6B_NhVFbPYcKD7ndet_QGUgzaFziobSCxhy0r6vtnyDPyGg",
-    "tickers": []
   },
   {
     "date": "2026-12-15",
@@ -558,161 +558,6 @@
     "summary": "Don't confuse maintenance with load shedding, says energy expert By Ludia Ngwadzai ENERGY expert Bonface Zulu has urged Zambians not to mistake planned maintenance works by Zesco for load shedding, saying routine maintenance is necessary to keep the ",
     "source": "Mast Media Zambia",
     "url": "https://mastmediazm.com/2026/09/dont-confuse-maintenance-with-load-shedding-says-energy-expert/",
-    "tickers": []
-  },
-  {
-    "date": "2026-11-16",
-    "category": "Macro",
-    "title": "The Hichilema Economic Playbook Ahead of the 2026 Elections By ...",
-    "summary": "President Hakainde Hichilema's first term may be remembered as one of the most aggressive economic stabilization periods in Zambia's recent history. When he took office in 2021: • Zambia was in debt default, • inflation was high, • investor confidenc",
-    "source": "Mwebantu",
-    "url": "https://www.mwebantu.com/the-hichilema-economic-playbook-ahead-of-the-2026-elections-by-professor-lubinda-haabazoka/",
-    "tickers": [
-      "CHIL"
-    ]
-  },
-  {
-    "date": "2026-11-16",
-    "category": "Macro",
-    "title": "Mwebantu Online Shopping | Mwebantu Ecommerce",
-    "summary": "Zambia's trusted online marketplace. Plot 34, Waterfalls, Lusaka, Zambia business@mwebantu.com +260974599870 Shop All Categories Deals New Arrivals Brands Top Stores Made in Zambia Customer Care Help Center Track Order Returns & Refunds Buyer Protect",
-    "source": "Mwebantu",
-    "url": "https://shop.mwebantu.com/",
-    "tickers": [
-      "SHOP"
-    ]
-  },
-  {
-    "date": "2026-11-16",
-    "category": "Macro",
-    "title": "THE 2027 BUDGET: Where will the K284.8 BILLION Go?",
-    "summary": "So, what does Zambia's proposed K284.8 billion budget for 2027 offer? One encouraging development is how much Zambia expects to raise itself. Domestic revenue will finance K233.7 billion, or 82.1% of expenditure, compared with 58.7% in 2021 and 76% i",
-    "source": "Mwebantu",
-    "url": "https://www.mwebantu.com/the-2027-budget-where-will-the-k284-8-billion-go-%F0%9F%87%BF%F0%9F%87%B2-by-prof-lubinda-haabazoka/",
-    "tickers": []
-  },
-  {
-    "date": "2026-11-16",
-    "category": "Macro",
-    "title": "Zambia Among Four African Countries Better Managed Economically, World ...",
-    "summary": "ZAMBIA has been named among four African countries showing significant improvement in economic management, according to the World Bank. In its Africa Economic Update report released Tuesday, the Bank listed Zambia, Nigeria, Ethiopia and Angola as cou",
-    "source": "Mwebantu",
-    "url": "https://www.mwebantu.com/zambia-among-four-african-countries-better-managed-economically-world-bank-says/",
-    "tickers": []
-  },
-  {
-    "date": "2026-11-16",
-    "category": "Commodities",
-    "title": "Zambia Economy 2026: Copper, Inflation & Cost of Living",
-    "summary": "Key Takeaways Zambia's economy is entering a critical phase as President Hakainde Hichilema begins his second term, with debt restructuring, copper production, inflation, the Zambian kwacha, electricity shortages and the cost of living remaining cent",
-    "source": "Bloomberg",
-    "url": "https://theafripost.com/zambia-economy-debt-copper-revenue-inflation/",
-    "tickers": [
-      "CHIL"
-    ]
-  },
-  {
-    "date": "2026-11-16",
-    "category": "Macro",
-    "title": "Blog: How Zambia turned a debt buyback into development gains",
-    "summary": "In June 2026, Zambia completed a debt management operation that drew international attention. Following its 2024 debt restructuring, the country launched a buyback of a US$1.36 billion bond maturing in 2053. It replaced part of that commercial debt w",
-    "source": "Reuters",
-    "url": "https://thecommonwealth.org/news/blog-how-zambia-turned-debt-buyback-development-gains",
-    "tickers": []
-  },
-  {
-    "date": "2026-11-16",
-    "category": "Macro",
-    "title": "From debt distress to renewed confidence: Zambia's next chapter",
-    "summary": "Copper continues to underpin growth prospects Although growth is expected to accelerate this year, it reflects a downgrade compared to earlier projections amid softer mining activity and persistent electricity shortages. That said, Zambia continues t",
-    "source": "Reuters",
-    "url": "https://mcbgroup.com/insights/article/from-debt-distress-to-renewed-confidence--zambia-s-next-chapter",
-    "tickers": []
-  },
-  {
-    "date": "2026-11-16",
-    "category": "Macro",
-    "title": "Zambia Debt-for-Energy Swap Explained (2026)",
-    "summary": "Business & Economy Zambia's Debt-for-Energy Swap Explained Zambia bought back a US$1.36 billion bond with an AfDB loan and committed US$275 million in savings to the power grid. A world first - explained, with the criticisms.",
-    "source": "Reuters",
-    "url": "https://zambianeconomist.com/zambia-debt-for-energy-swap-explained/",
-    "tickers": []
-  },
-  {
-    "date": "2026-11-16",
-    "category": "Market",
-    "title": "PDF SENS ANNOUNCEMENT - luse.co.zm",
-    "summary": "In line with the Listings Requirements of the Lusaka Securities Exchange (\"LuSE\"), Shareholders are referred to the Company's previous Cautionary Announcement dated 18 February 2026 wherein the Board of Directors of ZAFFICO Plc (\"ZAFFICO\" or the \"Com",
-    "source": "LuSE Official",
-    "url": "https://www.luse.co.zm/wp-content/uploads/2026/05/ZAFFICO-Cautionary-Announcement.pdf",
-    "tickers": []
-  },
-  {
-    "date": "2026-11-16",
-    "category": "Market",
-    "title": "PDF Market update - luse.co.zm",
-    "summary": "The September 2026 performance of the Lusaka Securities Exchange presents a mixed picture. While equity market liquidity saw a significant, albeit singular, boost, the underlying index sentiment remained bearish, and bond market activity softened.",
-    "source": "LuSE Official",
-    "url": "https://www.luse.co.zm/wp-content/uploads/2026/10/Market-update.pdf",
-    "tickers": []
-  },
-  {
-    "date": "2026-11-14",
-    "category": "Corporate",
-    "title": "ZCCM-IH targets copper trading, energy and formalised gold output",
-    "summary": "Speaking at the same ZACCI symposium, ZCCM-IH board chairperson Phesto Musonda said the state investment vehicle is investing in energy to support the national goal of 10,000MW of generation capacity by 2031 and is working to formalise gold production. Separately reported this week, ZCCM-IH also plans to enter copper trading directly to capture more revenue from mineral sales, a shift beyond passive shareholdings. The stock closed unchanged at K148.",
-    "source": "Zambia 24 / Kwacha News",
-    "url": "https://zambia24.com/2026/11/14/zra-moves-to-tighten-monitoring-of-mineral-value-chain/",
-    "tickers": [
-      "ZCCM-IH"
-    ]
-  },
-  {
-    "date": "2026-11-14",
-    "category": "Macro",
-    "title": "ZRA tightens mineral value-chain monitoring as copper royalties top K13bn",
-    "summary": "Zambia Revenue Authority Commissioner General Dingani Banda told the ZACCI 2027 Budget Copperbelt Symposium that ZRA will strengthen monitoring of the mineral value chain after copper generated more than K13 billion in mineral royalty revenue in 2025. He flagged only K64 million collected from a single gold operator, and more than K25 billion of VAT refunds paid last year with fraudulent claims on fictitious exports a live problem. ZACCI president Anthony Kabaghe said government owes businesses over K11.2 billion in VAT refunds.",
-    "source": "Zambia 24",
-    "url": "https://zambia24.com/2026/11/14/zra-moves-to-tighten-monitoring-of-mineral-value-chain/",
-    "tickers": [
-      "ZCCM-IH",
-      "CECZ"
-    ]
-  },
-  {
-    "date": "2026-11-12",
-    "category": "Market",
-    "title": "LuSE begins pilot transition to T+1 securities settlement",
-    "summary": "The Lusaka Securities Exchange published a general announcement on 12 November 2026 confirming the commencement of a pilot transition to a T+1 securities settlement cycle, moving from the current T+2 convention. Faster settlement shortens counterparty exposure, frees collateral for market makers and is a prerequisite for the exchange deepening secondary-market liquidity. Brokers and custodians are expected to run the pilot before a full cut-over.",
-    "source": "LuSE SENS",
-    "url": "https://www.luse.co.zm/sens-category/general-announcements/",
-    "tickers": []
-  },
-  {
-    "date": "2026-11-06",
-    "category": "Market",
-    "title": "LuSE eases 0.25% to 24,626.43 as ZNCO leads decliners",
-    "summary": "The Lusaka Securities Exchange closed Friday 6 November 2026 with the LASI Index down 0.25% at 24,626.43 and market capitalisation at roughly ZMW 329.9 billion. Breadth was negative at 2 advancers, 5 decliners and 16 unchanged on the exchange's own board (third-party tallies put it 3/5/11). Zambia National Commercial Bank (ZNCO) -0.56% to K8.90, REIZUSD -9.09% to K0.10 and KLRE -2.78% to K0.35 led the fallers; SCBL +1.02% to K0.99 and ZFCO +0.34% to K2.97 were the only gainers. CECZ dominated turnover at K283,371 across 18,904 shares, with ATEL (K74,686), ZNCO (K63,295), DCZM (K52,863) and CHIL (K30,521) next.",
-    "source": "Mansa Markets / LuSE",
-    "url": "https://www.mansamarkets.com/zambia/summary/2026-11-06",
-    "tickers": [
-      "ZNCO",
-      "CECZ",
-      "ATEL",
-      "DCZM",
-      "CHIL",
-      "SCBL",
-      "ZFCO",
-      "KLRE"
-    ]
-  },
-  {
-    "date": "2026-11-06",
-    "category": "Macro",
-    "title": "Zambia's November outlook: IMF sees 5.6% growth, but fuel and kwacha pressure bite",
-    "summary": "Two months into President Hichilema's second term, the IMF projects 5.6% growth for Zambia in 2026 on strong agriculture, mining and exports, while the World Bank's October assessment sees 5.2% average growth over 2026-2028 and warns it is still not fast enough to cut poverty quickly. The immediate pressures are rising fuel costs feeding through to transport and business costs, kwacha softness, tight credit conditions and household purchasing power. Government is framing the second term as a shift from stabilisation to growth under the Grow Zambia Agenda.",
-    "source": "Zambian Eye",
-    "url": "https://zambianeye.com/zambia-economic-outlook-november-2026/",
     "tickers": []
   }
 ]
