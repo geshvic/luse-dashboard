@@ -2,11 +2,11 @@
   {
     "name": "Copper",
     "symbol": "LME",
-    "price": 12160,
+    "price": 11920,
     "unit": "USD/tonne",
-    "change": -1239,
-    "changePct": -9.25,
-    "zmwValue": 215354,
+    "change": -240,
+    "changePct": -1.97,
+    "zmwValue": 211103,
     "icon": "🟠",
     "note": "70% of Zambia's exports"
   },
