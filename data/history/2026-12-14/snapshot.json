@@ -1,0 +1,353 @@
+{
+  "asOf": "2026-12-14",
+  "marketCap": 333.59,
+  "marketCapBillion": true,
+  "lasiIndex": 23909.74,
+  "summary": {
+    "trades": 2306,
+    "volume": 1161707,
+    "value": 2984860.52,
+    "valueCurrency": "ZMW"
+  },
+  "stocks": [
+    {
+      "ticker": "AECI",
+      "name": "AECI",
+      "price": 100,
+      "change": null,
+      "trades": 11,
+      "volume": 36,
+      "value": 3600
+    },
+    {
+      "ticker": "ATEL",
+      "name": "ATEL",
+      "price": 222,
+      "change": null,
+      "trades": 89,
+      "volume": 4451,
+      "value": 988122
+    },
+    {
+      "ticker": "BATA",
+      "name": "BATA",
+      "price": 23.43,
+      "change": 4.68,
+      "trades": 152,
+      "volume": 984,
+      "value": 22176
+    },
+    {
+      "ticker": "BATZ",
+      "name": "BATZ",
+      "price": 16,
+      "change": null,
+      "trades": 60,
+      "volume": 439,
+      "value": 6961.1
+    },
+    {
+      "ticker": "CECZ",
+      "name": "CECZ",
+      "price": 13.28,
+      "change": 0.72,
+      "trades": 181,
+      "volume": 8815,
+      "value": 117310.04
+    },
+    {
+      "ticker": "CHIL",
+      "name": "CHIL",
+      "price": 47,
+      "change": null,
+      "trades": 68,
+      "volume": 2104,
+      "value": 98886
+    },
+    {
+      "ticker": "FARM",
+      "name": "FARM",
+      "price": 5.8,
+      "change": null,
+      "trades": null,
+      "volume": null,
+      "value": null
+    },
+    {
+      "ticker": "MAFS",
+      "name": "MAFS",
+      "price": 1.81,
+      "change": null,
+      "trades": null,
+      "volume": null,
+      "value": null
+    },
+    {
+      "ticker": "NATB",
+      "name": "NATB",
+      "price": 2.6,
+      "change": null,
+      "trades": 64,
+      "volume": 1162,
+      "value": 3010.4
+    },
+    {
+      "ticker": "PUMA",
+      "name": "PUMA",
+      "price": 5.85,
+      "change": -0.07,
+      "trades": 192,
+      "volume": 3153,
+      "value": 18430.71
+    },
+    {
+      "ticker": "SCBL",
+      "name": "SCBL",
+      "price": 1.17,
+      "change": null,
+      "trades": 128,
+      "volume": 17057,
+      "value": 19956.55
+    },
+    {
+      "ticker": "SHOP",
+      "name": "SHOP",
+      "price": 350,
+      "change": null,
+      "trades": 5,
+      "volume": 16,
+      "value": 5661
+    },
+    {
+      "ticker": "ZABR",
+      "name": "ZABR",
+      "price": 7.99,
+      "change": null,
+      "trades": 37,
+      "volume": 336,
+      "value": 2672.76
+    },
+    {
+      "ticker": "ZCCM-IH",
+      "name": "ZCCM-IH",
+      "price": 150,
+      "change": null,
+      "trades": 16,
+      "volume": 127,
+      "value": 18922
+    },
+    {
+      "ticker": "ZFCO",
+      "name": "ZFCO",
+      "price": 5.01,
+      "change": 0.01,
+      "trades": 87,
+      "volume": 8063,
+      "value": 40480.48
+    },
+    {
+      "ticker": "ZMBF",
+      "name": "ZMBF",
+      "price": 1.6,
+      "change": null,
+      "trades": 296,
+      "volume": 1018563,
+      "value": 1329700.28
+    },
+    {
+      "ticker": "ZMFA",
+      "name": "ZMFA",
+      "price": 18.5,
+      "change": null,
+      "trades": 14,
+      "volume": 120,
+      "value": 2220
+    },
+    {
+      "ticker": "ZMRE",
+      "name": "ZMRE",
+      "price": 2.74,
+      "change": null,
+      "trades": 55,
+      "volume": 707,
+      "value": 1928.83
+    },
+    {
+      "ticker": "ZNCO",
+      "name": "ZNCO",
+      "price": 8.47,
+      "change": null,
+      "trades": 423,
+      "volume": 29422,
+      "value": 249579.08
+    },
+    {
+      "ticker": "ZSUG",
+      "name": "ZSUG",
+      "price": 50.26,
+      "change": null,
+      "trades": 26,
+      "volume": 98,
+      "value": 5889.6
+    },
+    {
+      "ticker": "REIZUSD",
+      "name": "REIZUSD",
+      "price": 0.12,
+      "change": null,
+      "trades": 38,
+      "volume": 2013,
+      "value": 234.54
+    },
+    {
+      "ticker": "DCZM",
+      "name": "DCZM",
+      "price": 27.46,
+      "change": null,
+      "trades": 29,
+      "volume": 761,
+      "value": 20886.22
+    },
+    {
+      "ticker": "KLRE",
+      "name": "KLRE",
+      "price": 0.36,
+      "change": null,
+      "trades": 244,
+      "volume": 57447,
+      "value": 20680.31
+    }
+  ],
+  "marketClose": {
+    "lasiIndex": 23909.74,
+    "lasiChange": 264.82,
+    "lasiChangePct": 1.12,
+    "totalTrades": 2306,
+    "totalVolume": 1161707,
+    "totalValue": 2984860.52,
+    "marketCapTotal": 310.83,
+    "marketCapExclShoprite": 133.66,
+    "marketCapUnit": "Billion ZMW",
+    "sessionSummary": "2306 trades across 1,161,707 shares. Turnover K2.98M. LASI up 1.12% to 23,909.74. Breadth: 3 advancers, 1 decliner, 19 unchanged."
+  },
+  "gainers": [
+    {
+      "ticker": "BATA",
+      "name": "BATA",
+      "price": 23.43,
+      "change": 4.68,
+      "changePct": 24.96,
+      "volume": 984
+    },
+    {
+      "ticker": "CECZ",
+      "name": "CECZ",
+      "price": 13.28,
+      "change": 0.72,
+      "changePct": 5.73,
+      "volume": 8815
+    },
+    {
+      "ticker": "ZFCO",
+      "name": "ZFCO",
+      "price": 5.01,
+      "change": 0.01,
+      "changePct": 0.2,
+      "volume": 8063
+    }
+  ],
+  "decliners": [
+    {
+      "ticker": "PUMA",
+      "name": "PUMA",
+      "price": 5.85,
+      "change": -0.07,
+      "changePct": -1.18,
+      "volume": 3153
+    }
+  ],
+  "mostActiveByValue": [
+    {
+      "ticker": "ZMBF",
+      "name": "ZMBF",
+      "price": 1.6,
+      "volume": 1018563,
+      "value": 1329700.28,
+      "trades": 296
+    },
+    {
+      "ticker": "ATEL",
+      "name": "ATEL",
+      "price": 222,
+      "volume": 4451,
+      "value": 988122,
+      "trades": 89
+    },
+    {
+      "ticker": "ZNCO",
+      "name": "ZNCO",
+      "price": 8.47,
+      "volume": 29422,
+      "value": 249579.08,
+      "trades": 423
+    },
+    {
+      "ticker": "CECZ",
+      "name": "CECZ",
+      "price": 13.28,
+      "volume": 8815,
+      "value": 117310.04,
+      "trades": 181
+    },
+    {
+      "ticker": "CHIL",
+      "name": "CHIL",
+      "price": 47,
+      "volume": 2104,
+      "value": 98886,
+      "trades": 68
+    }
+  ],
+  "mostActiveByVolume": [
+    {
+      "ticker": "ZMBF",
+      "name": "ZMBF",
+      "price": 1.6,
+      "volume": 1018563,
+      "value": 1329700.28,
+      "trades": 296
+    },
+    {
+      "ticker": "KLRE",
+      "name": "KLRE",
+      "price": 0.36,
+      "volume": 57447,
+      "value": 20680.31,
+      "trades": 244
+    },
+    {
+      "ticker": "ZNCO",
+      "name": "ZNCO",
+      "price": 8.47,
+      "volume": 29422,
+      "value": 249579.08,
+      "trades": 423
+    },
+    {
+      "ticker": "SCBL",
+      "name": "SCBL",
+      "price": 1.17,
+      "volume": 17057,
+      "value": 19956.55,
+      "trades": 128
+    },
+    {
+      "ticker": "CECZ",
+      "name": "CECZ",
+      "price": 13.28,
+      "volume": 8815,
+      "value": 117310.04,
+      "trades": 181
+    }
+  ]
+}
