@@ -1,112 +1,142 @@
 {
-  "asOf": "2026-11-27",
-  "source": "fxfeed.io daily fixes (USD/EUR/GBP/ZAR) + open.er-api.com (BWP/CNY) + BoZ reference",
-  "ratesLastUpdated": "2026-11-27 15:45 UTC",
+  "asOf": "2026-12-15",
+  "source": "exchangerate-api (open.er-api.com) USD base, 15 Dec 2026 00:02 UTC; crosses derived. No daily ZMW series available this run — day/week fields left null rather than estimated.",
+  "ratesLastUpdated": "2026-12-15 00:02 UTC",
   "baseNote": "Rates show ZMW per 1 unit of foreign currency. Higher ZMW = Kwacha weaker (depreciating); lower ZMW = Kwacha stronger (appreciating).",
   "mpRate": 10.75,
-  "mpRateNote": "Monetary Policy Rate cut 250bps to 10.75% at the 30 September 2026 MPC (from 13.25%), the lowest in several years, as inflation eased back inside the BoZ target band. Prior path: 13.25% held at the August 2026 MPC (26 Aug); 25bps cut from 13.50% at the May 2026 MPC; 75bps cut from 14.25% on 11 Feb 2026. The 30 Sep decision coincided with the 10% copper-concentrate export duty taking effect and the start of IMF successor-programme talks.",
+  "mpRateNote": "Monetary Policy Rate held at 10.75% at the 27 November 2026 MPC, per press coverage of the decision (\"Zambia Holds Rate at 10.75% Amid Kwacha Slide\"), after the 250bps cut to 10.75% at the 30 September 2026 MPC (from 13.25%). Prior path: 13.25% held at the August 2026 MPC (26 Aug); 25bps cut from 13.50% at the May 2026 MPC; 75bps cut from 14.25% on 11 Feb 2026.",
   "rates": {
     "USD": {
       "buy": null,
       "sell": null,
-      "mid": 20.9026,
-      "marketMid": 20.9026,
-      "bozMid": 20.838,
+      "mid": 21.841888,
+      "marketMid": 21.841888,
+      "bozMid": null,
       "trend": "weakening",
-      "dayAgo": 20.8577,
-      "weekAgo": 20.6288,
-      "twoWeeksAgo": 20.4591,
-      "oneMonthAgo": 20.2306,
-      "sixMonthsAgo": 22.5,
-      "note": "1 USD = 20.9026 ZMW (market fix, 27 Nov 2026, fxfeed.io). BoZ reference 20.838 on 27 Nov per third-party aggregator. The kwacha has lost 1.3% against the dollar in a week and 2.2% against the 16 Nov snapshot (20.6407), printing the month's weakest level (Nov high 20.9026). The slide accelerated after 23 Nov (20.6479), with four straight sessions of depreciation into month-end."
+      "dayAgo": null,
+      "weekAgo": null,
+      "twoWeeksAgo": null,
+      "oneMonthAgo": null,
+      "priorSnapshot": {
+        "date": "2026-11-27",
+        "mid": 20.9026
+      },
+      "note": "1 USD = 21.841888 ZMW (15 Dec 2026, 00:02 UTC, exchangerate-api). The kwacha has lost 4.49% against the dollar since the 27 Nov snapshot (20.9026) and is now within ~0.7% of the K22 mark. Zambian media report eight consecutive sessions of depreciation into 14 Dec, the longest losing streak of 2026."
     },
     "GBP": {
-      "mid": 27.4273,
+      "mid": 28.0879,
       "trend": "weakening",
-      "dayAgo": 27.3313,
-      "weekAgo": 27.075,
-      "oneMonthAgo": 26.9637,
-      "note": "1 GBP = 27.4273 ZMW (27 Nov 2026, fxfeed.io). +1.3% w/w, i.e. kwacha softer against sterling in line with the broad dollar move; +0.47% vs the 16 Nov snapshot (27.2985)."
+      "dayAgo": null,
+      "weekAgo": null,
+      "twoWeeksAgo": null,
+      "oneMonthAgo": null,
+      "priorSnapshot": {
+        "date": "2026-11-27",
+        "mid": 27.4273
+      },
+      "note": "1 GBP = 28.0879 ZMW (15 Dec 2026). +2.41% vs the 27 Nov snapshot (27.4273) — kwacha softer against sterling, in line with the dollar move."
     },
     "EUR": {
-      "mid": 22.9027,
+      "mid": 23.4885,
       "trend": "weakening",
-      "dayAgo": 22.8912,
-      "weekAgo": 22.6711,
-      "oneMonthAgo": 22.557,
-      "note": "1 EUR = 22.9027 ZMW (27 Nov 2026, fxfeed.io). +1.02% w/w and +0.58% vs the 16 Nov snapshot (22.7713) — kwacha softer, though the euro move lags the dollar's."
+      "dayAgo": null,
+      "weekAgo": null,
+      "twoWeeksAgo": null,
+      "oneMonthAgo": null,
+      "priorSnapshot": {
+        "date": "2026-11-27",
+        "mid": 22.9027
+      },
+      "note": "1 EUR = 23.4885 ZMW (15 Dec 2026). +2.56% vs the 27 Nov snapshot (22.9027) — kwacha softer, though the euro cross lags the dollar's."
     },
     "ZAR": {
-      "mid": 1.2041,
+      "mid": 1.2402,
       "trend": "weakening",
-      "dayAgo": 1.1882,
-      "weekAgo": 1.1809,
-      "oneMonthAgo": 1.2164,
-      "note": "1 ZAR = 1.2041 ZMW (27 Nov 2026, fxfeed.io; 1 ZMW = 0.83050 ZAR). +1.97% w/w, i.e. kwacha softer against the rand, but still 1.28% firmer than the 16 Nov snapshot (1.2197). The rand firmed with other EM currencies this week while the kwacha lagged."
+      "dayAgo": null,
+      "weekAgo": null,
+      "twoWeeksAgo": null,
+      "oneMonthAgo": null,
+      "priorSnapshot": {
+        "date": "2026-11-27",
+        "mid": 1.2041
+      },
+      "note": "1 ZAR = 1.2402 ZMW (15 Dec 2026; 1 ZMW = 0.8063 ZAR). +3% vs the 27 Nov snapshot (1.2041). The rand has been firmer against a strong dollar than the kwacha, so the cross has moved against the kwacha by less than USD/ZMW."
     },
     "BWP": {
-      "mid": 1.4064,
-      "trend": "strengthening",
-      "weekAgo": null,
+      "mid": 1.5129,
+      "trend": "weakening",
       "dayAgo": null,
-      "note": "1 BWP = 1.4064 ZMW (open.er-api.com, 27 Nov 2026 00:02 UTC). No intermediate daily quote captured; level is 4.6% below the 16 Nov snapshot (1.4740), i.e. kwacha firmer against the pula on this print."
+      "weekAgo": null,
+      "twoWeeksAgo": null,
+      "oneMonthAgo": null,
+      "priorSnapshot": {
+        "date": "2026-11-27",
+        "mid": 1.4064
+      },
+      "note": "1 BWP = 1.5129 ZMW (15 Dec 2026). +7.57% vs the 27 Nov snapshot (1.4064) — the widest cross move, reflecting the pula's own softness against the dollar."
     },
     "CNY": {
-      "mid": 3.1143,
+      "mid": 3.2591,
       "trend": "weakening",
-      "weekAgo": null,
       "dayAgo": null,
-      "note": "1 CNY = 3.1143 ZMW (open.er-api.com, 27 Nov 2026 00:02 UTC). +1.84% vs the 16 Nov snapshot (3.0581) — kwacha softer against the yuan, consistent with the dollar move."
+      "weekAgo": null,
+      "twoWeeksAgo": null,
+      "oneMonthAgo": null,
+      "priorSnapshot": {
+        "date": "2026-11-27",
+        "mid": 3.1143
+      },
+      "note": "1 CNY = 3.2591 ZMW (15 Dec 2026). +4.65% vs the 27 Nov snapshot (3.1143) — kwacha softer against the yuan, consistent with the dollar move."
     }
   },
   "trendAnalysis": {
-    "direction": "USD/ZMW 20.9026 on 27 Nov — the weakest kwacha print of November and 2.2% softer than the 16 Nov snapshot (20.6407). The move has been steady rather than disorderly: 20.6288 a week ago, 20.7288 on 24 Nov, 20.8577 on 26 Nov and 20.9026 today, with the BoZ reference at 20.838. Against the crosses the kwacha is softer on sterling (+1.3% w/w to 27.4273), the euro (+1.0% to 22.9027), the rand (+2.0% to 1.2041) and the yuan (+1.8% vs the 16 Nov snapshot to 3.1143) — a broad, dollar-led move rather than a Zambia-specific shock, though month-end corporate demand is likely amplifying it.",
-    "dayChange": 0.215,
-    "twoWeekChange": 2.167,
-    "oneMonthChange": 3.321,
-    "sixMonthChange": -7.1,
-    "ytdChange": -16.4,
+    "direction": "USD/ZMW 21.841888 on 15 Dec — down 4.49% from the 27 Nov snapshot (20.9026) and the weakest kwacha print of Q4 2026. The decline has been persistent rather than a single repricing: local press count eight consecutive sessions of depreciation into 14 Dec, with the pair closing in on K22. Against the crosses the kwacha is softer on sterling (+2.41%), the euro (+2.56%), the rand (+3%), the pula (+7.57%) and the yuan (+4.65%) — a broad dollar-led move, with the narrower rand and euro crosses confirming it is USD strength plus onshore demand rather than a Zambia-specific shock.",
+    "dayChange": null,
+    "twoWeekChange": 4.49,
+    "oneMonthChange": null,
+    "sixMonthChange": -2.92,
+    "ytdChange": -12.6,
     "drivers": [
-      "Record copper output ~890K tonnes (2025) — strong export earnings",
-      "Copper prices holding near highs through November 2026 — supportive for export receipts",
-      "Record maize harvest >4M tonnes — reduced food import needs",
-      "Debt restructuring ~94% complete — sovereign risk premium compressing",
-      "IMF successor programme: US$1.47bn staff-level agreement; IMF sees 5.6% growth in 2026",
-      "BoZ cut the MPR 250bps to 10.75% on 30 September 2026 as inflation eased back into the target band",
-      "10% copper-concentrate export duty took effect 30 September 2026",
-      "Lobito rail corridor progressing (AFC, ~US$1.3bn pledged) — long-run logistics cost relief",
-      "LuSE moving to a T+1 settlement pilot (announced 12 Nov 2026) — deeper, faster secondary market",
-      "Offsets: broad US dollar strength into late November, month-end corporate USD demand, higher fuel import costs, softer domestic policy stance after the September cut"
+      "IMF Executive Board approved a new 36-month US$1.43bn credit facility (15 Dec 2026) with a fiscal-discipline conditionality package — supportive for reserves and the 2027 budget",
+      "Eight consecutive sessions of kwacha depreciation into 14 Dec — the longest losing streak of 2026",
+      "A resurgent US dollar pressing African currencies broadly (Bloomberg, 14 Dec) — kwacha, cedi and others all under pressure",
+      "Record copper output ~890K tonnes and copper prices near highs — the standing offset for export receipts",
+      "Debt restructuring ~94% complete; IMF successor programme now signed rather than pending",
+      "BoZ MPR at 10.75% after the 250bps September cut — lower carry reduces the appeal of kwacha assets",
+      "Lobito rail corridor progressing — long-run logistics cost relief",
+      "LuSE T+1 settlement pilot (announced 12 Nov 2026) — deeper, faster secondary market",
+      "Offsets: seasonal import demand, fuel import costs, softer domestic policy stance, and post-IMF-approval aid inflows not yet reaching the market"
     ],
-    "outlook": "The kwacha has now retraced the entire October–early-November firming and trades at the weak end of its November range. USD/ZMW broke 20.75 on 25 Nov and 20.85 on 26 Nov, and today's 20.9026 is the month high; the BoZ fix (20.838) is running only ~0.3% below the market print, so this is onshore demand, not just an offshore premium. Fundamentals remain supportive — record copper output, copper prices near highs, reserves around US$5.5bn, near-complete debt restructuring, the US$1.47bn IMF staff-level agreement and the Lobito corridor — but the immediate drivers are dollar strength and month-end corporate demand, with an easier policy stance post the 30 September MPR cut reducing the carry appeal of kwacha assets. Watch 21.00: a weekly close above it opens 21.25–21.40; a slip back under 20.65 would mark the move as month-end flow and mean-revert.",
-    "projection3m": "USD/ZMW 20.40–21.60 range. Copper earnings and IMF inflows supportive; dollar strength, soft policy and fuel imports the main risks.",
-    "projection6m": "USD/ZMW 19.80–21.50 range. Direction hinges on fiscal continuity, copper earnings through the Lobito/export-logistics build-out, the pace of further BoZ easing and the global dollar cycle.",
+    "outlook": "The kwacha has now given back the entire October–November firming and then some. USD/ZMW moved from 20.9026 on 27 Nov to 21.841888 on 15 Dec, a 4.49% slide in under three weeks, driven by broad dollar strength plus onshore demand, with eight straight down sessions into 14 Dec. The IMF board approval of the US$1.43bn facility is a genuine positive for the fundamental case — reserves, budget support, cheaper external funding — but it is a medium-term anchor, not a same-week FX fix, and the market has not traded it as one. Watch K22.00: a weekly close above it opens 22.25–22.50. A slip back under 21.50 would suggest the move is seasonal demand and mean-reverts.",
+    "projection3m": "USD/ZMW 20.80–22.60 range. IMF inflows, copper earnings and reserves supportive; dollar strength, softer policy and seasonal import demand the main risks.",
+    "projection6m": "USD/ZMW 20.00–22.00 range. Direction hinges on fiscal continuity under the new IMF programme, copper earnings through the Lobito build-out, the pace of further BoZ easing and the global dollar cycle.",
     "snapshotComparisons": {
       "USD": {
-        "abs": 0.2619,
-        "pct": 1.27
+        "abs": 0.9393,
+        "pct": 4.49
       },
       "GBP": {
-        "abs": 0.1288,
-        "pct": 0.47
+        "abs": 0.6606,
+        "pct": 2.41
       },
       "EUR": {
-        "abs": 0.1314,
-        "pct": 0.58
+        "abs": 0.5858,
+        "pct": 2.56
       },
       "ZAR": {
-        "abs": -0.0156,
-        "pct": -1.28
+        "abs": 0.0361,
+        "pct": 3
       },
       "BWP": {
-        "abs": -0.0676,
-        "pct": -4.59
+        "abs": 0.1065,
+        "pct": 7.57
       },
       "CNY": {
-        "abs": 0.0562,
-        "pct": 1.84
+        "abs": 0.1448,
+        "pct": 4.65
       }
-    }
+    },
+    "snapshotBasis": "Comparisons are versus the 27 November 2026 snapshot (USD 20.9026). No daily ZMW series was retrievable this run, so day/week/month fields are null rather than interpolated."
   },
-  "bozNote": "BoZ reference: 1 USD = 20.838 ZMW on 27 Nov 2026 (third-party aggregator tracking the boz.zm widget). Market fix 20.9026 per fxfeed.io daily series, ~0.3% above the official reference — a much narrower gap than the ~0.85% offshore premium recorded on 16 Nov, consistent with the move being driven by onshore demand."
+  "bozNote": "No Bank of Zambia reference print was retrievable this run: boz.zm serves its rate widget via client-side JS and returned no extractable figures. The USD rate above is the exchangerate-api daily fix at 15 Dec 2026 00:02 UTC. Historical gap between that fix and the BoZ reference has been ~0.3%."
 }
