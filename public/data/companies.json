@@ -577,5 +577,26 @@
     "listed": true,
     "note": "USD-denominated REIT. No trades Jun 5. NEW ADDITION.",
     "sharesOutstanding": null
+  },
+  {
+    "ticker": "OSKP",
+    "name": "OneSquareK Property Development PLC",
+    "sector": "Real Estate",
+    "subSector": "Property Development",
+    "market": "ALT-M",
+    "price": 12.76,
+    "change": null,
+    "changePct": 0,
+    "volume": null,
+    "trades": null,
+    "value": null,
+    "marketCap": 25520000,
+    "freeFloat": null,
+    "pe": null,
+    "dividendYield": null,
+    "ipo": "Dec 2026",
+    "listed": true,
+    "note": "IPO at ZK12.76; admitted to trading on LuSE Alt-M 17 Dec 2026. NEW ADDITION.",
+    "sharesOutstanding": 2000000
   }
 ]

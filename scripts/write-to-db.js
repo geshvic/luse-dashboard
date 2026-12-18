@@ -1,4 +1,4 @@
-// write-to-db.js — After the scraper builds fresh JSON, write it to SQLite
+// write-to-db.js - After the scraper builds fresh JSON, write it to SQLite
 // Called from refresh-and-deploy.js after build-static.js succeeds
 const path = require('path');
 const db = require('../db');
@@ -19,10 +19,18 @@ function main() {
   const summary = loadJSON('market-summary.json');
   const date = summary?.asOf || today;
 
+  // 0. Companies FIRST - daily_prices.ticker has a FK to companies.ticker,
+  //    so newly listed tickers must exist before prices are inserted.
+  const companies = loadJSON('companies.json');
+  if (companies) {
+    db.upsertCompany(companies);
+    console.log(`[write-to-db] [ok] Companies: ${companies.length}`);
+  }
+
   // 1. Daily prices
   if (stocks) {
     db.upsertDailyPricesBatch(date, stocks);
-    console.log(`[write-to-db] ✓ Daily prices: ${stocks.length} stocks`);
+    console.log(`[write-to-db] [ok] Daily prices: ${stocks.length} stocks`);
   }
 
   // 2. Market summary
@@ -43,7 +51,7 @@ function main() {
       decliners,
       unchanged: (stocks?.length || 0) - advancers - decliners
     });
-    console.log(`[write-to-db] ✓ Market summary: LASI ${mc.lasiIndex}`);
+    console.log(`[write-to-db] [ok] Market summary: LASI ${mc.lasiIndex}`);
   }
 
   // 3. Commodities
@@ -52,7 +60,7 @@ function main() {
     for (const c of commodities) {
       db.upsertCommodity(date, c);
     }
-    console.log(`[write-to-db] ✓ Commodities: ${commodities.length}`);
+    console.log(`[write-to-db] [ok] Commodities: ${commodities.length}`);
   }
 
   // 4. Exchange rates
@@ -68,23 +76,16 @@ function main() {
       });
     }
     const currencies = Object.keys(currency.rates).filter(k => k !== 'trendAnalysis');
-    console.log(`[write-to-db] ✓ Exchange rates: ${currencies.length} currencies`);
-  }
-
-  // 5. Companies (update metadata)
-  const companies = loadJSON('companies.json');
-  if (companies) {
-    db.upsertCompany(companies);
-    console.log(`[write-to-db] ✓ Companies: ${companies.length}`);
+    console.log(`[write-to-db] [ok] Exchange rates: ${currencies.length} currencies`);
   }
 
   const stats = db.stats();
-  console.log(`\n[write-to-db] ✅ Database updated. Total: ${stats.daily_prices} price records, ${stats.companies} companies, ${stats.lasi_index} LASI days`);
+  console.log(`\n[write-to-db] Done. Database updated. Total: ${stats.daily_prices} price records, ${stats.companies} companies, ${stats.lasi_index} LASI days`);
 }
 
 try {
   main();
 } catch (err) {
-  console.error('[write-to-db] ❌ Failed:', err.message);
+  console.error('[write-to-db] Failed:', err.message);
   process.exit(1);
 }
