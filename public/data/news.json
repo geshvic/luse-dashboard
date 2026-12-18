@@ -1,5 +1,63 @@
 [
   {
+    "date": "2026-12-18",
+    "category": "FX",
+    "title": "Zambia's currency gives up 27% gain in topsy-turvy year - Bloomberg",
+    "summary": "The kwacha has erased the advance that made it the world's best-performing currency as recently as August. It peaked at 17.41 per dollar after a 27% gain in the year to 11 June and now trades around 21.87-21.98, roughly 26% above that peak. TradingEconomics put USD/ZMW at 21.98 on 18 Dec, up 0.35% on the session and 6.70% weaker over the past month.",
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/zambia-s-currency-gives-up-27-gain-in-topsy-turvy-year",
+    "tickers": []
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Market",
+    "title": "LuSE Daily Market: LASI +0.11% to 24,817.8 — 2,351 trades, K0.97M turnover",
+    "summary": "The Lusaka Securities Exchange All-Share Index closed 0.11% higher at 24,817.8 on Friday 18 December 2026, adding 27.27 points. 2,351 trades were recorded across 250,163 shares worth K970,206. ZNCO led by value (K226,352) and ATEL followed (K203,570), while KLRE led by volume (112,508 shares). Breadth was positive: 5 advancers, 3 decliners, 16 unchanged. ZABR -2.38% and REIZUSD -8.33% were the weakest names; CECZ +1.54% the strongest of the active line.",
+    "source": "LuSE Official",
+    "url": "https://www.luse.co.zm/trading/market-data/",
+    "tickers": [
+      "ZNCO",
+      "ATEL",
+      "KLRE",
+      "CECZ",
+      "ZABR",
+      "ZSUG",
+      "ZMBF",
+      "REIZUSD"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Economy",
+    "title": "Zambia inflation edges up to 6.4% in November",
+    "summary": "Annual inflation rose to 6.4% in November 2026 from 6.3% in October, per ZamStats data tracked by TradingEconomics. The rate remains near the low end of the historical range and well inside the BoZ 6-8% target band, but the flat-to-rising print removes some room for further aggressive easing after September's 250bps cut to 10.75%.",
+    "source": "TradingEconomics / ZamStats",
+    "url": "https://tradingeconomics.com/zambia/inflation-cpi",
+    "tickers": []
+  },
+  {
+    "date": "2026-12-17",
+    "category": "Economy",
+    "title": "IDC to scale up investments in 2027 across energy, agriculture and mining - Lusaka Times",
+    "summary": "The Industrial Development Corporation says it will accelerate investments in energy, agriculture, mining, manufacturing and health in 2027 to support implementation of the national development plan. The pipeline is medium-term and does not change near-term FX or earnings flows, but it is a signal of state capital deployment into sectors where LuSE names (CECZ, ZCCM-IH, ZSUG) are exposed.",
+    "source": "Lusaka Times",
+    "url": "https://www.lusakatimes.com/2026/12/17/idc-to-scale-up-investments-in-2027/",
+    "tickers": [
+      "CECZ",
+      "ZCCM-IH",
+      "ZSUG"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "category": "Economy",
+    "title": "October records a trade deficit of US$0.24 billion - ZamStats",
+    "summary": "October 2026 recorded a merchandise trade deficit of US$0.24 billion, with exports up 1.7% month-on-month and imports up 4.2%. Import growth outpacing exports is the immediate structural leak in the balance of payments and fits the kwacha's December softness, even with copper output and prices supportive.",
+    "source": "ZamStats",
+    "url": "https://www.zamstats.gov.zm/category/economic-statistics/",
+    "tickers": []
+  },
+  {
     "date": "2026-12-15",
     "category": "Market",
     "title": "CEC tops LuSE trades with K1m turnover",
