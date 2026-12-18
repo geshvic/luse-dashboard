@@ -2,56 +2,56 @@
   {
     "ticker": "AECI",
     "name": "AECI",
-    "price": 100,
+    "price": 99,
     "change": null,
-    "trades": 11,
-    "volume": 36,
-    "value": 3600
+    "trades": 7,
+    "volume": 85,
+    "value": 8245
   },
   {
     "ticker": "ATEL",
     "name": "ATEL",
     "price": 222,
-    "change": null,
-    "trades": 89,
-    "volume": 4451,
-    "value": 988122
+    "change": 0.01,
+    "trades": 58,
+    "volume": 917,
+    "value": 203570.32
   },
   {
     "ticker": "BATA",
     "name": "BATA",
-    "price": 23.43,
-    "change": 4.68,
-    "trades": 152,
-    "volume": 984,
-    "value": 22176
+    "price": 18.74,
+    "change": -0.01,
+    "trades": 61,
+    "volume": 1151,
+    "value": 21569.32
   },
   {
     "ticker": "BATZ",
     "name": "BATZ",
-    "price": 16,
+    "price": 15.98,
     "change": null,
-    "trades": 60,
-    "volume": 439,
-    "value": 6961.1
+    "trades": 35,
+    "volume": 2016,
+    "value": 32212.92
   },
   {
     "ticker": "CECZ",
     "name": "CECZ",
-    "price": 13.28,
-    "change": 0.72,
-    "trades": 181,
-    "volume": 8815,
-    "value": 117310.04
+    "price": 13.84,
+    "change": 0.21,
+    "trades": 210,
+    "volume": 4622,
+    "value": 64127.75
   },
   {
     "ticker": "CHIL",
     "name": "CHIL",
     "price": 47,
     "change": null,
-    "trades": 68,
-    "volume": 2104,
-    "value": 98886
+    "trades": 53,
+    "volume": 414,
+    "value": 22266.5
   },
   {
     "ticker": "FARM",
@@ -76,72 +76,72 @@
     "name": "NATB",
     "price": 2.6,
     "change": null,
-    "trades": 64,
-    "volume": 1162,
-    "value": 3010.4
+    "trades": 47,
+    "volume": 707,
+    "value": 1836.7
   },
   {
     "ticker": "PUMA",
     "name": "PUMA",
-    "price": 5.85,
-    "change": -0.07,
-    "trades": 192,
-    "volume": 3153,
-    "value": 18430.71
+    "price": 5.89,
+    "change": 0.01,
+    "trades": 214,
+    "volume": 2380,
+    "value": 14022.27
   },
   {
     "ticker": "SCBL",
     "name": "SCBL",
-    "price": 1.17,
+    "price": 1.16,
     "change": null,
-    "trades": 128,
-    "volume": 17057,
-    "value": 19956.55
+    "trades": 108,
+    "volume": 11903,
+    "value": 13807.48
   },
   {
     "ticker": "SHOP",
     "name": "SHOP",
     "price": 350,
     "change": null,
-    "trades": 5,
-    "volume": 16,
-    "value": 5661
+    "trades": null,
+    "volume": null,
+    "value": null
   },
   {
     "ticker": "ZABR",
     "name": "ZABR",
-    "price": 7.99,
-    "change": null,
-    "trades": 37,
-    "volume": 336,
-    "value": 2672.76
+    "price": 7.8,
+    "change": -0.19,
+    "trades": 24,
+    "volume": 833,
+    "value": 6497.4
   },
   {
     "ticker": "ZCCM-IH",
     "name": "ZCCM-IH",
     "price": 150,
     "change": null,
-    "trades": 16,
-    "volume": 127,
-    "value": 18922
+    "trades": 11,
+    "volume": 261,
+    "value": 39150
   },
   {
     "ticker": "ZFCO",
     "name": "ZFCO",
-    "price": 5.01,
-    "change": 0.01,
-    "trades": 87,
-    "volume": 8063,
-    "value": 40480.48
+    "price": 5.51,
+    "change": 0.02,
+    "trades": 82,
+    "volume": 3355,
+    "value": 18485.22
   },
   {
     "ticker": "ZMBF",
     "name": "ZMBF",
     "price": 1.6,
     "change": null,
-    "trades": 296,
-    "volume": 1018563,
-    "value": 1329700.28
+    "trades": 202,
+    "volume": 41991,
+    "value": 67185.41
   },
   {
     "ticker": "ZMFA",
@@ -149,61 +149,70 @@
     "price": 18.5,
     "change": null,
     "trades": 14,
-    "volume": 120,
-    "value": 2220
+    "volume": 123,
+    "value": 2390.95
   },
   {
     "ticker": "ZMRE",
     "name": "ZMRE",
     "price": 2.74,
     "change": null,
-    "trades": 55,
-    "volume": 707,
-    "value": 1928.83
+    "trades": 28,
+    "volume": 1339,
+    "value": 3668.86
   },
   {
     "ticker": "ZNCO",
     "name": "ZNCO",
-    "price": 8.47,
-    "change": null,
-    "trades": 423,
-    "volume": 29422,
-    "value": 249579.08
+    "price": 8.93,
+    "change": 0.06,
+    "trades": 162,
+    "volume": 25339,
+    "value": 226352.65
   },
   {
     "ticker": "ZSUG",
     "name": "ZSUG",
-    "price": 50.26,
+    "price": 62.8,
     "change": null,
-    "trades": 26,
-    "volume": 98,
-    "value": 5889.6
+    "trades": 46,
+    "volume": 1635,
+    "value": 102676.4
   },
   {
     "ticker": "REIZUSD",
     "name": "REIZUSD",
-    "price": 0.12,
-    "change": null,
-    "trades": 38,
-    "volume": 2013,
-    "value": 234.54
+    "price": 0.11,
+    "change": -0.01,
+    "trades": 44,
+    "volume": 2225,
+    "value": 253.59
   },
   {
     "ticker": "DCZM",
     "name": "DCZM",
-    "price": 27.46,
+    "price": 27.15,
     "change": null,
-    "trades": 29,
-    "volume": 761,
-    "value": 20886.22
+    "trades": 10,
+    "volume": 58,
+    "value": 1579.04
   },
   {
     "ticker": "KLRE",
     "name": "KLRE",
     "price": 0.36,
     "change": null,
-    "trades": 244,
-    "volume": 57447,
-    "value": 20680.31
+    "trades": 336,
+    "volume": 112508,
+    "value": 40470.66
+  },
+  {
+    "ticker": "OSKP",
+    "name": "OSKP",
+    "price": 12.76,
+    "change": null,
+    "trades": null,
+    "volume": null,
+    "value": null
   }
 ]
