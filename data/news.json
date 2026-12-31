@@ -1,12 +1,75 @@
 [
   {
     "date": "2026-12-31",
-    "category": "Corporate",
-    "title": "Standard Blog Whole Post",
-    "summary": "Zambian Business Timeshttps://zambianbusinesstimes.com › pa...",
-    "source": "Zambian Business Times",
-    "url": "https://www.google.com/goto?url=CAESfwHEIkXXW9KQYtnpedTkHgmnNzVOGcrDhnIukptMENEmV1UP2N3-RxC9nqF-EK3uzC1a_QbXrq6QhKkJucQgNaQ3hKmsDNN9sTOOJ6N6cC6hRTF7FMBOdYx3-cxdEWT5kV1fflnNggV-wamagJwbrNK1VWJprlH67p8-mH-icGw",
+    "category": "Market",
+    "title": "LuSE Daily Market: LASI +2.83% to 27,089.65 — 2,763 trades, K1.17M turnover",
+    "summary": "The Lusaka Securities Exchange All-Share Index closed 2.83% higher at 27,089.65 on Thursday 31 December 2026, adding 745.54 points. 2,763 trades were recorded across 327,236 shares worth K1,168,357. CECZ led by value (K235,516 on 13,525 shares, 356 trades), ZMBF followed (K196,089), then CHIL (K162,160), ATEL (K126,282) and ZSUG (K87,044). KLRE led by volume (109,503 shares) ahead of ZMBF (122,624, also the top volume name) while CECZ chipped in. Breadth: 7 advancers, 2 decliners, 15 unchanged. CHIL +24.00% to K62 and KLRE +16.22% to K0.43 were the strongest; ZFCO +6.41%, ZNCO +3.91%, CECZ +1.52%, DCZM +0.70% and PUMA +0.51% also gained. BATA -0.70% and ZMBF -6.98% were the only fallers. Market cap K352.17bn (K151.43bn ex-Shoprite).",
+    "source": "LuSE Official",
+    "url": "https://www.luse.co.zm/trading/market-data/",
+    "tickers": [
+      "CECZ",
+      "ZMBF",
+      "CHIL",
+      "ATEL",
+      "ZSUG",
+      "KLRE",
+      "ZFCO",
+      "ZNCO",
+      "DCZM",
+      "PUMA",
+      "BATA"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "category": "FX",
+    "title": "Kwacha holds above K22.70 as copper rallies; T-bill auction oversubscribed",
+    "summary": "Absa Bank Zambia market commentary (via Zambia Monitor) put USD/ZMW at K22.6800 bid / K22.7300 offer on the interbank, unchanged to the close, with FX activity thin. Interbank trading volumes fell to K380m from K490m and market liquidity to K8.69bn from K9.22bn; the weighted overnight interbank rate held at 10.75%. Thursday's Treasury bill auction was oversubscribed with yields unchanged across all maturities. On commodities, the most-traded SHFE copper contract gained 1.20% to CNY93,140 (~US$13,941/t) after an extended mine shutdown in Chile and tight Chinese availability — the main support under the kwacha. This is the most recent Absa commentary available and is consistent with the 31 Dec fix of 22.7469.",
+    "source": "Absa Bank Zambia / Zambia Monitor",
+    "url": "https://www.zambiamonitor.com/kwacha-remains-stable-as-copper-prices-rise/",
     "tickers": []
+  },
+  {
+    "date": "2026-12-31",
+    "category": "Economy",
+    "title": "Tax incentives under review as revenue forgone falls to K12.57bn (1.7% of GDP)",
+    "summary": "Finance Minister Situmbeko Musokotwane presented the 2025 Tax Expenditure Report on Thursday, putting revenue forgone through incentives, exemptions and reliefs at K12.57bn or 1.7% of GDP, down from K13.03bn / 2.0% in 2024. Import and export duties made up K9.2bn of the total, with manufacturing (K4.97bn) and mining (K4.59bn) the largest beneficiary sectors. Government said it will streamline the framework to reward capital investment, job creation and technology transfer rather than unproductive activity — a fiscal-consolidation signal relevant to mining-sector incentives and to the 2027 budget arithmetic.",
+    "source": "Zambia Monitor",
+    "url": "https://www.zambiamonitor.com/zambia-to-streamline-tax-incentives-as-revenue-forgone-hits-k12-57-billion/",
+    "tickers": [
+      "ZCCM-IH"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "category": "Mining",
+    "title": "MRC suspends three Chingola mineral processing plants over tailings risk",
+    "summary": "The Minerals Regulation Commission ordered Copa Investment, Yaxiang Investment and Colorstone Copper Investment to suspend processing in Lulamba, Chingola after joint MRC/ZEMA inspections on 28 December found uncontained tailings at all three sites. Copa's first tailings storage facility had reached capacity with inadequate drainage; Yaxiang was found trucking and dumping uncontained mineral waste. The action follows a separate government intervention in Chingola mining disputes and signals a firmer environmental-enforcement stance across the Copperbelt artisanal and small-processing segment.",
+    "source": "Zambia Monitor",
+    "url": "https://www.zambiamonitor.com/zambia-halts-operations-at-three-chingola-mineral-processing-plants-over-environmental-risks/",
+    "tickers": [
+      "ZCCM-IH"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "category": "Energy",
+    "title": "Zambia prioritises five cross-border fuel pipelines to cut supply risk",
+    "summary": "Government has prioritised development of five regional petroleum pipeline connections as part of the 2027 and beyond infrastructure plan, aimed at reducing reliance on road-transported fuel and cutting landed cost. Longer-term logistics relief; no near-term earnings impact for listed names, but relevant to the fuel import bill that is currently the largest leakage in the FX account.",
+    "source": "Zambia Monitor",
+    "url": "https://www.zambiamonitor.com/zambia-eyes-five-regional-fuel-pipelines-to-reduce-supply-risks/",
+    "tickers": []
+  },
+  {
+    "date": "2026-12-31",
+    "category": "Economy",
+    "title": "National electricity access rises to 56% in 2026 from 34% in 2021 — minister",
+    "summary": "The Energy Minister said national electricity access reached 56% in 2026, up from 34% in 2021, with government targeting further expansion. Directly relevant to CECZ's distribution footprint and to the demand outlook for grid capacity; also a reminder that connection growth does not equal firm supply, with hydro and imports still the constraint.",
+    "source": "Zambia Monitor",
+    "url": "https://www.zambiamonitor.com/zambias-electricity-minister-says-access-rises-to-56/",
+    "tickers": [
+      "CECZ"
+    ]
   },
   {
     "date": "2026-12-18",

@@ -1,167 +1,167 @@
 {
-  "asOf": "2026-12-18",
-  "source": "exchangerate-api (open.er-api.com) USD base, 18 Dec 2026 00:02 UTC; crosses derived. Day change computed vs the 16 Dec fix (USD 21.702046). No daily ZMW series available, so week/month fields left null rather than estimated.",
-  "ratesLastUpdated": "2026-12-18 00:02 UTC",
+  "asOf": "2026-12-31",
+  "source": "exchangerate-api (open.er-api.com) ZMW-base table, fix of 31 Dec 2026 00:02 UTC; USD/GBP/EUR/ZAR/BWP/CNY inverted to ZMW per unit. Change computed vs the 18 Dec 2026 snapshot (USD 21.8721) — a 13-day gap, the prior published print. No daily ZMW series available, so week/month fields left null rather than estimated.",
+  "ratesLastUpdated": "2026-12-31 00:02 UTC",
   "baseNote": "Rates show ZMW per 1 unit of foreign currency. Higher ZMW = Kwacha weaker (depreciating); lower ZMW = Kwacha stronger (appreciating).",
   "mpRate": 10.75,
-  "mpRateNote": "Monetary Policy Rate held at 10.75% at the 27 November 2026 MPC, per press coverage of the decision (\"Zambia Holds Rate at 10.75% Amid Kwacha Slide\"), after the 250bps cut to 10.75% at the 30 September 2026 MPC (from 13.25%). Prior path: 13.25% held at the August 2026 MPC (26 Aug); 25bps cut from 13.50% at the May 2026 MPC; 75bps cut from 14.25% on 11 Feb 2026.",
+  "mpRateNote": "Monetary Policy Rate held at 10.75% at the 27 November 2026 MPC, per press coverage of the decision (\"Zambia Holds Rate at 10.75% Amid Kwacha Slide\"), after the 250bps cut to 10.75% at the 30 September 2026 MPC (from 13.25%). Prior path: 13.25% held at the August 2026 MPC (26 Aug); 25bps cut from 13.50% at the May 2026 MPC; 75bps cut from 14.25% on 11 Feb 2026. The weighted overnight interbank rate was still 10.75% in Absa's latest market commentary.",
   "rates": {
     "USD": {
       "buy": null,
       "sell": null,
-      "mid": 21.8721,
-      "marketMid": 21.8721,
+      "mid": 22.7469,
+      "marketMid": 22.7469,
       "bozMid": null,
       "trend": "weakening",
-      "dayAgo": 1,
+      "dayAgo": 13,
       "weekAgo": null,
       "twoWeeksAgo": null,
       "oneMonthAgo": null,
       "priorSnapshot": {
-        "date": "2026-11-27",
-        "mid": 20.9026
+        "date": "2026-12-18",
+        "mid": 21.8721
       },
-      "note": "1 USD = 21.8721 ZMW (18 Dec 2026, 00:02 UTC, exchangerate-api). Kwacha gave back the 15–16 Dec bounce: +0.78% (weaker) versus the 16 Dec fix (21.7020), and 4.64% weaker than the 27 Nov snapshot (20.9026). Intraday crosses on 18 Dec printed near 21.98 (TradingEconomics) and 21.9785 (Forbes, 16:50 UTC).",
-      "dayChangePct": 0.78,
-      "snapshotPct": 4.64,
-      "yesterdayMid": 21.702046
+      "note": "1 USD = 22.7469 ZMW (31 Dec 2026, 00:02 UTC, exchangerate-api ZMW-base table inverted). +0.8748 ZMW / +4.00% (weaker kwacha) versus the 18 Dec snapshot (21.8721), and 8.79% weaker than the 27 Nov snapshot (20.9026). Absa Bank Zambia's latest interbank commentary (carried by Zambia Monitor) quoted the dollar at K22.6800 buying / K22.7300 selling with the market quiet — consistent with the fix and confirming the pair has settled above K22.00.",
+      "dayChangePct": 4.0,
+      "snapshotPct": 8.79,
+      "yesterdayMid": 21.8721
     },
     "GBP": {
-      "mid": 27.9517,
+      "mid": 28.936,
       "trend": "weakening",
-      "dayAgo": 1,
+      "dayAgo": 13,
       "weekAgo": null,
       "twoWeeksAgo": null,
       "oneMonthAgo": null,
       "priorSnapshot": {
-        "date": "2026-11-27",
-        "mid": 27.4273
+        "date": "2026-12-18",
+        "mid": 27.9517
       },
-      "note": "1 GBP = 27.9517 ZMW (18 Dec 2026). +0.32% (weaker kwacha) vs 27.8639; +1.91% vs the 27 Nov snapshot (27.4273).",
-      "dayChangePct": 0.32,
-      "snapshotPct": 1.91,
-      "yesterdayMid": 27.8639,
-      "marketMid": 27.9517
+      "note": "1 GBP = 28.9360 ZMW (31 Dec 2026). +0.9843 / +3.52% (weaker kwacha) vs the 18 Dec print (27.9517); +5.50% vs the 27 Nov snapshot (27.4273).",
+      "dayChangePct": 3.52,
+      "snapshotPct": 5.5,
+      "yesterdayMid": 27.9517,
+      "marketMid": 28.936
     },
     "EUR": {
-      "mid": 23.4335,
+      "mid": 24.1447,
       "trend": "weakening",
-      "dayAgo": 1,
+      "dayAgo": 13,
       "weekAgo": null,
       "twoWeeksAgo": null,
       "oneMonthAgo": null,
       "priorSnapshot": {
-        "date": "2026-11-27",
-        "mid": 22.9027
+        "date": "2026-12-18",
+        "mid": 23.4335
       },
-      "note": "1 EUR = 23.4335 ZMW (18 Dec 2026). +0.39% vs 23.3421; +2.32% vs the 27 Nov snapshot (22.9027).",
-      "dayChangePct": 0.39,
-      "snapshotPct": 2.32,
-      "yesterdayMid": 23.3421,
-      "marketMid": 23.4335
+      "note": "1 EUR = 24.1447 ZMW (31 Dec 2026). +0.7112 / +3.03% vs the 18 Dec print (23.4335); +5.42% vs the 27 Nov snapshot (22.9027).",
+      "dayChangePct": 3.03,
+      "snapshotPct": 5.42,
+      "yesterdayMid": 23.4335,
+      "marketMid": 24.1447
     },
     "ZAR": {
-      "mid": 1.2368,
+      "mid": 1.2692,
       "trend": "weakening",
-      "dayAgo": 1,
+      "dayAgo": 13,
       "weekAgo": null,
       "twoWeeksAgo": null,
       "oneMonthAgo": null,
       "priorSnapshot": {
-        "date": "2026-11-27",
-        "mid": 1.2041
+        "date": "2026-12-18",
+        "mid": 1.2368
       },
-      "note": "1 ZAR = 1.2368 ZMW (18 Dec 2026; 1 ZMW = 0.8085 ZAR). +0.43% vs 1.2315; +2.71% vs the 27 Nov snapshot (1.2041).",
-      "dayChangePct": 0.43,
-      "snapshotPct": 2.72,
-      "yesterdayMid": 1.2315,
-      "marketMid": 1.2368
+      "note": "1 ZAR = 1.2692 ZMW (31 Dec 2026; 1 ZMW = 0.7879 ZAR). +0.0324 / +2.62% vs the 18 Dec print (1.2368); +5.41% vs the 27 Nov snapshot (1.2041). The rand has held firmer than the kwacha, so the cross has moved less than USD/ZMW.",
+      "dayChangePct": 2.62,
+      "snapshotPct": 5.41,
+      "yesterdayMid": 1.2368,
+      "marketMid": 1.2692
     },
     "BWP": {
-      "mid": 1.5031,
+      "mid": 1.5427,
       "trend": "weakening",
-      "dayAgo": 1,
+      "dayAgo": 13,
       "weekAgo": null,
       "twoWeeksAgo": null,
       "oneMonthAgo": null,
       "priorSnapshot": {
-        "date": "2026-11-27",
-        "mid": 1.4064
+        "date": "2026-12-18",
+        "mid": 1.5031
       },
-      "note": "1 BWP = 1.5031 ZMW (18 Dec 2026). +0.89% vs 1.4898; +6.88% vs the 27 Nov snapshot (1.4064).",
-      "dayChangePct": 0.89,
-      "snapshotPct": 6.88,
-      "yesterdayMid": 1.4898,
-      "marketMid": 1.5031
+      "note": "1 BWP = 1.5427 ZMW (31 Dec 2026). +0.0396 / +2.63% vs the 18 Dec print (1.5031); +9.69% vs the 27 Nov snapshot (1.4064).",
+      "dayChangePct": 2.63,
+      "snapshotPct": 9.69,
+      "yesterdayMid": 1.5031,
+      "marketMid": 1.5427
     },
     "CNY": {
-      "mid": 3.2582,
+      "mid": 3.413,
       "trend": "weakening",
-      "dayAgo": 1,
+      "dayAgo": 13,
       "weekAgo": null,
       "twoWeeksAgo": null,
       "oneMonthAgo": null,
       "priorSnapshot": {
-        "date": "2026-11-27",
-        "mid": 3.1143
+        "date": "2026-12-18",
+        "mid": 3.2582
       },
-      "note": "1 CNY = 3.2582 ZMW (18 Dec 2026). +0.70% vs 3.2356; +4.62% vs the 27 Nov snapshot (3.1143).",
-      "dayChangePct": 0.7,
-      "snapshotPct": 4.62,
-      "yesterdayMid": 3.2356,
-      "marketMid": 3.2582
+      "note": "1 CNY = 3.4130 ZMW (31 Dec 2026). +0.1548 / +4.75% vs the 18 Dec print (3.2582); +9.59% vs the 27 Nov snapshot (3.1143). The yuan cross has moved the most of the majors because the renminbi has been strong against the dollar while the kwacha weakened.",
+      "dayChangePct": 4.75,
+      "snapshotPct": 9.59,
+      "yesterdayMid": 3.2582,
+      "marketMid": 3.413
     }
   },
   "trendAnalysis": {
-    "direction": "USD/ZMW 21.8721 on 18 Dec 00:02 UTC — the kwacha gave back the 15–16 Dec bounce, weakening 0.78% from the 21.7020 fix to 21.8721 and now 4.64% weaker than the 27 Nov snapshot (20.9026). Crosses moved the same way (sterling +0.32%, euro +0.39%, rand +0.43%, yuan +0.70%, pula +0.89% in ZMW terms), so this is a dollar move rather than a Zambia-specific story. Bloomberg (18 Dec) notes the kwacha has now erased the entire 27% gain that made it the world's best-performing currency in the year to 11 June, when it peaked at 17.41/USD; it trades roughly 26% above that peak.",
-    "dayChange": 0.78,
-    "twoWeekChange": 4.64,
-    "oneMonthChange": null,
-    "sixMonthChange": -2.17,
-    "ytdChange": -11.92,
+    "direction": "USD/ZMW 22.7469 on 31 Dec (00:02 UTC fix) — the kwacha extended its slide through the second half of December, weakening 4.00% (21.8721 to 22.7469) over the 13 days since the 18 Dec snapshot and 8.79% since 27 Nov (20.9026). The prior run flagged K22.00 as the level in play; it has now broken and held above it, with Absa's interbank quote at K22.68/22.73 on the last active session. Every cross moved the same way (sterling +3.52%, euro +3.03%, rand +2.62%, yuan +4.75%, pula +2.63% in ZMW terms), so this is still a broad kwacha/dollar story rather than a single-cross dislocation — but the rand and pula crosses lagging confirms the kwacha is the weak leg.",
+    "dayChange": 4.0,
+    "twoWeekChange": 4.0,
+    "oneMonthChange": 8.79,
+    "sixMonthChange": 1.75,
+    "ytdChange": -8.39,
     "drivers": [
-      "Kwacha erased its full 2026 rally — Bloomberg (18 Dec): the 27% advance to a 17.41 peak on 11 June is gone, a round trip from best-performing to worst",
-      "IMF Executive Board approved the new 36-month US$1.43bn ECF (14–15 Dec) with fiscal-discipline conditionality — supportive for reserves and the 2027 budget, but one session of relief did not hold",
-      "Broad dollar strength continues to press African currencies (Bloomberg, 14 Dec) — the dominant cross-market driver",
-      "November inflation edged up to 6.4% y/y from 6.3% in October (ZamStats) — still low, but the disinflation tailwind is flattening",
-      "October merchandise trade deficit of US$0.24bn; exports +1.7% m/m, imports +4.2% m/m — import demand is the near-term FX leak",
-      "Record copper output ~890K tonnes and copper prices near highs — the standing offset for export receipts",
-      "Debt restructuring ~94% complete; IMF successor programme now signed rather than pending",
-      "BoZ MPR at 10.75% after the 250bps September cut — lower carry reduces the appeal of kwacha assets",
-      "IDC signalling scaled-up 2027 investment in energy, agriculture, mining, manufacturing and health (Lusaka Times, 17 Dec) — medium-term pipeline, no immediate FX effect",
-      "Lobito rail corridor progressing — long-run logistics cost relief",
-      "Offsets: seasonal import demand, fuel import costs, softer domestic policy stance, and IMF inflows not yet reaching the market"
+      "Kwacha has now given back the entire 27% 2026 rally — Bloomberg's 18 Dec piece marked the round trip from 17.41/USD peak (11 June) to above 22.70, roughly 30% above that peak",
+      "IMF 36-month US$1.43bn ECF approved 14–15 Dec; the one-session relief it bought at 21.70 has been fully retraced and then some",
+      "Broad dollar strength through December pressing all African units — the dominant cross-market driver",
+      "BoZ MPR at 10.75% after the 250bps September cut; overnight interbank still 10.75% — thinner carry support for the kwacha",
+      "Market liquidity fell to K8.69bn from K9.22bn and interbank FX volumes to K380m from K490m (Absa commentary) — thin liquidity amplifies moves",
+      "Copper supportive: SHFE front contract +1.2% to CNY93,140 (~US$13,941/t) on a Chile mine shutdown and tight Chinese availability — the standing offset for export receipts",
+      "Thursday's Treasury bill auction oversubscribed with yields unchanged across maturities — no rate signal to arrest the slide as yet",
+      "November inflation 6.4% y/y (from 6.3%) — still inside the 6–8% target band but the disinflation tailwind is flat",
+      "Tax expenditure report (31 Dec): revenue forgone K12.57bn / 1.7% of GDP in 2025, down from K13.03bn / 2.0% — mining took K4.59bn of incentives, relevant to ZCCM-IH and the mining complex",
+      "Record copper output ~890K tonnes and debt restructuring ~94% complete — structural supports that are not translating into near-term FX supply",
+      "Offsets: seasonal import demand, fuel import costs, softer domestic policy stance, IMF inflows not yet reaching the market"
     ],
-    "outlook": "The 15–16 Dec firming to 21.70 has been fully retraced and then some: the fix at 21.8721 puts the pair above the level that preceded the IMF board approval, and intraday crosses on 18 Dec reached 21.97–21.98. The K22.00 line is now the level in play rather than a ceiling to test from below. A clean break and close above 22.00 opens the 22.30–22.60 September highs; for the slide to be arrested the pair needs to reclaim 21.70 and hold it for two or three fixes.",
-    "projection3m": "USD/ZMW 21.00–23.20 range. The range has shifted up with the break above K21.90: IMF disbursements, copper earnings and reserves are the supports, dollar strength, softer policy and seasonal import demand the risks.",
-    "projection6m": "USD/ZMW 20.50–22.50 range. Direction hinges on fiscal continuity under the new IMF programme, copper earnings through the Lobito build-out, the pace of further BoZ easing and the global dollar cycle.",
+    "outlook": "K22.00 has flipped from ceiling to floor. The pair sits at 22.75 with the Absa interbank market closed to 22.68/22.73 and volumes thin, which means the 22.30–22.60 September-high zone is now behind it and the next reference is the 23.00 psychological level. For the slide to be arrested the pair needs to reclaim 22.30 and hold it for two or three consecutive fixes; a clean break above 23.00 opens 23.40–23.60. Year-end thinness is doing part of the work — expect the first two weeks of January, with importer demand back and the IMF inflow still pending deployment, to be the real test of whether this is a December liquidity artefact or a repricing.",
+    "projection3m": "USD/ZMW 21.80–23.60 range. Supports: copper near highs, IMF disbursements, reserves, seasonal post-harvest FX. Risks: dollar strength, importer demand into Q1, softer policy, thin liquidity.",
+    "projection6m": "USD/ZMW 21.00–23.20 range. Direction hinges on fiscal continuity under the new IMF programme, copper earnings through the Lobito build-out, the pace of further BoZ easing and the global dollar cycle.",
     "snapshotComparisons": {
       "USD": {
-        "abs": 0.9695,
-        "pct": 4.64
+        "abs": 0.8748,
+        "pct": 4.0
       },
       "GBP": {
-        "abs": 0.5244,
-        "pct": 1.91
+        "abs": 0.9843,
+        "pct": 3.52
       },
       "EUR": {
-        "abs": 0.5308,
-        "pct": 2.32
+        "abs": 0.7112,
+        "pct": 3.03
       },
       "ZAR": {
-        "abs": 0.0327,
-        "pct": 2.72
+        "abs": 0.0324,
+        "pct": 2.62
       },
       "BWP": {
-        "abs": 0.0967,
-        "pct": 6.88
+        "abs": 0.0396,
+        "pct": 2.63
       },
       "CNY": {
-        "abs": 0.1439,
-        "pct": 4.62
+        "abs": 0.1548,
+        "pct": 4.75
       }
     },
-    "snapshotBasis": "Comparisons are versus the 27 November 2026 snapshot (USD 20.9026). Day change is versus the 16 December 2026 fix (USD 21.702046) — the prior published print, a two-day gap. No daily ZMW series was retrievable, so week/month fields remain null rather than interpolated. sixMonthChange and ytdChange are measured against the same implied baselines used in the 16 Dec run (6M ≈ 22.355, YTD ≈ 24.831)."
+    "snapshotBasis": "Comparisons are versus the 18 December 2026 snapshot (USD 21.8721) — the prior published print, a 13-day gap over the Christmas period. No daily ZMW series was retrievable, so week/month fields remain null rather than interpolated. sixMonthChange and ytdChange are measured against the same implied baselines used in prior runs (6M ≈ 22.355, YTD ≈ 24.831); the year ends with the kwacha ~8.4% weaker than that baseline despite being the world's best performer in the first half."
   },
-  "bozNote": "No Bank of Zambia reference print was retrievable this run: boz.zm serves its rate widget via client-side JS (search index still shows a 3 Dec print of 21.1475). The rate above is the exchangerate-api daily fix at 18 Dec 2026 00:02 UTC; historical gap between that fix and the BoZ reference has been ~0.3%. Cross-checks on 18 Dec: TradingEconomics 21.98 (mid-session, +0.35% on the day), Forbes 21.9785 at 16:50 UTC."
+  "bozNote": "No Bank of Zambia reference print was retrievable this run: boz.zm serves its rate widget via client-side JS. The rate above is the exchangerate-api fix at 31 Dec 2026 00:02 UTC from the ZMW-base table (inverted), which has tracked the commercial interbank mid within ~0.3%. Cross-check: Absa Bank Zambia market commentary via Zambia Monitor quoted USD/ZMW at K22.6800 bid / K22.7300 offer on the interbank, unchanged to the close, with overnight interbank at 10.75%."
 }
