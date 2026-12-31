@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-31",
+    "category": "Corporate",
+    "title": "Standard Blog Whole Post",
+    "summary": "Zambian Business Timeshttps://zambianbusinesstimes.com › pa...",
+    "source": "Zambian Business Times",
+    "url": "https://www.google.com/goto?url=CAESfwHEIkXXW9KQYtnpedTkHgmnNzVOGcrDhnIukptMENEmV1UP2N3-RxC9nqF-EK3uzC1a_QbXrq6QhKkJucQgNaQ3hKmsDNN9sTOOJ6N6cC6hRTF7FMBOdYx3-cxdEWT5kV1fflnNggV-wamagJwbrNK1VWJprlH67p8-mH-icGw",
+    "tickers": []
+  },
+  {
     "date": "2026-12-18",
     "category": "FX",
     "title": "Zambia's currency gives up 27% gain in topsy-turvy year - Bloomberg",
@@ -55,15 +64,6 @@
     "summary": "October 2026 recorded a merchandise trade deficit of US$0.24 billion, with exports up 1.7% month-on-month and imports up 4.2%. Import growth outpacing exports is the immediate structural leak in the balance of payments and fits the kwacha's December softness, even with copper output and prices supportive.",
     "source": "ZamStats",
     "url": "https://www.zamstats.gov.zm/category/economic-statistics/",
-    "tickers": []
-  },
-  {
-    "date": "2026-12-15",
-    "category": "Market",
-    "title": "CEC tops LuSE trades with K1m turnover",
-    "summary": "The Mast Newspaperhttps://mastmediazm.com › Business",
-    "source": "Mast Media Zambia",
-    "url": "https://www.google.com/goto?url=CAESgwEBxCJF17WHX_lztWaZUW_i40MWBuypgERohbHgP4YldfFn7Gw_XwQpYMFzFievQv8YnhdgoqHKJPeEz6i_VPbworPRx2YUm8x8I-IM-YKAGba6M4IeMJM9Lk_xbAVDH9mxU2a5fvd3XzuaRPCOsfBKIvxvrzXHgUwOFP4dkOLTQqboLg&gsessionid=6dC2BdClH2_DHqgpHmvXGsaOui17DtVEpLWV_kfba6hcupbRW6uNhQ",
     "tickers": []
   },
   {
@@ -570,52 +570,5 @@
     "tickers": [
       "REIZUSD"
     ]
-  },
-  {
-    "date": "2026-11-16",
-    "category": "Corporate",
-    "title": "Zambia records K4.1bn trade surplus in July 2026 - Zambian Business Times",
-    "summary": "Zambia records K4.1bn trade surplus in July 2026 According to the Zambia Statistics Agency (ZAMSTATS) August report, Zambia posted a trade surplus of K4.1 billion in July 2026, down marginally from K4.2 billion in June, a K100 million (2.4%) decline.",
-    "source": "Zambian Business Times",
-    "url": "https://zambianbusinesstimes.com/zambia-records-k4-1bn-trade-surplus-in-july-2026/",
-    "tickers": []
-  },
-  {
-    "date": "2026-11-16",
-    "category": "Corporate",
-    "title": "FQM injects $2.6bn into Zambia economy - Zambian Business Times",
-    "summary": "‎By Tyndale Muchiya ‎‎In his recent keynote address at the Mining Indaba in Cape Town, President Hakainde Hichilema highlighted First Quantum Minerals' position as Zambia's largest taxpayer. ‎The following analysis of the mining company's most recent",
-    "source": "Zambian Business Times",
-    "url": "https://zambianbusinesstimes.com/fqm-injects-2-6bn-into-zambia-economy/",
-    "tickers": [
-      "CHIL"
-    ]
-  },
-  {
-    "date": "2026-11-16",
-    "category": "Market",
-    "title": "ZAMBIA NOW INVESTORS PARADISE - The Mast Newspaper",
-    "summary": "ZAMBIA NOW INVESTORS PARADISE …Solid policies have restored investor confidence - Kabuswe THE United Party for National Development (UPND) administration has transformed Zambia from a 2 per cent growth economy into a darling of foreign investors thro",
-    "source": "Mast Media Zambia",
-    "url": "https://mastmediazm.com/2026/06/zambia-now-investors-paradise/",
-    "tickers": []
-  },
-  {
-    "date": "2026-11-16",
-    "category": "Market",
-    "title": "CEC sets eyes on US$12bn investment - The Mast Newspaper",
-    "summary": "CEC sets eyes on US$12bn investment By Mast Reporter THE Copperbelt Energy Corporation (CEC) says it needs US$12 billion in investment and delivering 10 gigawatts of new generation capacity by 2030 to help ease Zambia's energy crisis. Managing direct",
-    "source": "Mast Media Zambia",
-    "url": "https://mastmediazm.com/2026/02/cec-sets-eyes-on-us12bn-investment/",
-    "tickers": []
-  },
-  {
-    "date": "2026-11-16",
-    "category": "Market",
-    "title": "Don't confuse maintenance with load shedding, says energy expert",
-    "summary": "Don't confuse maintenance with load shedding, says energy expert By Ludia Ngwadzai ENERGY expert Bonface Zulu has urged Zambians not to mistake planned maintenance works by Zesco for load shedding, saying routine maintenance is necessary to keep the ",
-    "source": "Mast Media Zambia",
-    "url": "https://mastmediazm.com/2026/09/dont-confuse-maintenance-with-load-shedding-says-energy-expert/",
-    "tickers": []
   }
 ]
