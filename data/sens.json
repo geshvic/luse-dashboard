@@ -1,5 +1,34 @@
 [
   {
+    "title": "LUSE MARKET HOLIDAYS 2027",
+    "date": "2026-12-31",
+    "category": "General Announcements",
+    "type": "General",
+    "tickers": [],
+    "source": "LuSE SENS",
+    "url": "https://www.luse.co.zm/sens-category/general-announcements/"
+  },
+  {
+    "title": "IZWE PLC- DIVIDEND NOTICE",
+    "date": "2026-12-22",
+    "category": "Dividends",
+    "type": "Dividends",
+    "tickers": [],
+    "source": "LuSE SENS",
+    "url": "https://www.luse.co.zm/sens-category/dividends/"
+  },
+  {
+    "title": "ZCCM IH CAUTIONARY ANNOUNCEMENT",
+    "date": "2026-12-16",
+    "category": "Cautionary Announcement",
+    "type": "Cautionary",
+    "tickers": [
+      "ZCCM-IH"
+    ],
+    "source": "LuSE SENS",
+    "url": "https://www.luse.co.zm/sens-category/cautionary-announcement/"
+  },
+  {
     "title": "ATEL – INTERIM UNAUDITED RESULTS",
     "date": "2026-11-27",
     "category": "Financial Statements",
