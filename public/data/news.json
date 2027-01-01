@@ -1,5 +1,14 @@
 [
   {
+    "date": "2027-01-01",
+    "category": "Corporate",
+    "title": "Standard Blog Whole Post",
+    "summary": "Zambian Business Timeshttps://zambianbusinesstimes.com › pa...",
+    "source": "Zambian Business Times",
+    "url": "https://www.google.com/goto?url=CAESfwHEIkXXpm9Erh0rIQeJq1iKuKy3KcRnZasSQHPWkgVNY3aV-dYxTK2JXfkFapISJwVihyKBz_2nFkBxZS7jzDTKWA-yuhkx7dC2rmgHLBOV7i_dul6dbKqJZEM0aLXh1PBPDnFSpcC2khT_yfzNAzS1DWEpOcAacKZQgZ7dto8",
+    "tickers": []
+  },
+  {
     "date": "2026-12-31",
     "category": "Market",
     "title": "LuSE Daily Market: LASI +2.83% to 27,089.65 — 2,763 trades, K1.17M turnover",
@@ -577,61 +586,5 @@
     "source": "Reuters",
     "url": "https://africabriefing.com/zambia-draws-fresh-investment-after-debt-recovery/",
     "tickers": []
-  },
-  {
-    "date": "2026-11-27",
-    "category": "Macro",
-    "title": "Zambia: 2025 Article IV Consultation, Fifth Review Under the ... - IMF",
-    "summary": "This paper presents Zambia's 2025 Article IV Consultation, Fifth Review under the Extended Credit Facility Arrangement, and Financing Assurances Review. Program performance has remained broadly satisfactory. All end-December 2024 quantitative perform",
-    "source": "Reuters",
-    "url": "https://www.imf.org/en/publications/cr/issues/2025/08/05/zambia-2025-article-iv-consultation-fifth-review-under-the-extended-credit-facility-569341",
-    "tickers": []
-  },
-  {
-    "date": "2026-11-27",
-    "category": "Macro",
-    "title": "PDF Zambia: A Case Study of Sovereign Debt Restructuring under the G20 ...",
-    "summary": "What followed—Zambia's 2020-24 sovereign debt restructuring under the G20 Common Framework—was an epic story of protracted and back-and-forth negotiations among various stakeholders that kept the Zambian economy in standstill for over 3.5 years.",
-    "source": "Reuters",
-    "url": "https://www.cgdev.org/sites/default/files/zambia-case-study-sovereign-debt-restructuring-under-g20-common-framework.pdf",
-    "tickers": []
-  },
-  {
-    "date": "2026-11-27",
-    "category": "Market",
-    "title": "PDF SENS ANNOUNCEMENT \"Announcement\") - luse.co.zm",
-    "summary": "MARKET UPDATE ON SALE OF WEALTH AND RETAIL BUSINESS Further to the Transaction Announcement dated 29 October 2025, the Extraordinary General Meeting (\"EGM\") Announcement dated 26 November 2025, the EGM Results Announcement dated 17 December 2025, the",
-    "source": "LuSE Official",
-    "url": "https://www.luse.co.zm/wp-content/uploads/2026/11/SCBZ-Market-Update-Announcement-SENS-18.11.2026.pdf",
-    "tickers": []
-  },
-  {
-    "date": "2026-11-27",
-    "category": "Market",
-    "title": "PDF SENS ANNOUNCEMENT \") - luse.co.zm",
-    "summary": "RISK WARNING The Notice or Announcement contained herein contains information that may be of a price-sensitive nature. Investors are advised to seek the advice of their investment advisor, stockbroker, or any professional duly licensed by the Securit",
-    "source": "LuSE Official",
-    "url": "https://www.luse.co.zm/wp-content/uploads/2026/11/ZCCM-IH-Results-of-EGM-Announcement-SENS-19.11.2026.pdf",
-    "tickers": []
-  },
-  {
-    "date": "2026-11-27",
-    "category": "Market",
-    "title": "PDF Market Announcement",
-    "summary": "The 1st Announcement informed shareholders that the Securities and Exchange Commission of Zambia (\"the SEC\" or \"the Commission\") had directed ZFI Holdings Limited (\"ZFI\") to undertake a mandatory offer in Madison Financial Services PLC (\"MFS\") trigge",
-    "source": "LuSE Official",
-    "url": "https://www.luse.co.zm/wp-content/uploads/2026/09/MFS-MANDATORY-OFFER-DRAFT-2ND-ANNOUNCEMENT-SENS.04.09.26.pdf",
-    "tickers": []
-  },
-  {
-    "date": "2026-11-16",
-    "category": "Market",
-    "title": "REIZ rights offer results published on LuSE SENS",
-    "summary": "Real Estate Investments Zambia (REIZ) released the results of its rights offer on LuSE SENS on 16 November 2026. The counter traded 8,616 shares and closed 8.33% lower at K0.11 on the USD-quoted line (REIZUSD), the weakest move on the board. Investors should treat the rights-offer outcome as the driver of the move rather than any change in underlying property valuations.",
-    "source": "LuSE SENS",
-    "url": "https://www.luse.co.zm/sens-category/general-announcements/",
-    "tickers": [
-      "REIZUSD"
-    ]
   }
 ]
